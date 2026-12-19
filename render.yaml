@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: june-x-ultra
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node --max-old-space-size=384 --expose-gc index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "20"
+      - key: SESSION_ID
+        sync: false
+      - key: OWNER_NUMBER
+        sync: false
+      - key: PAIRING_NUMBER
+        sync: false
+      - key: OPENWEATHER_API_KEY
+        sync: false
+      - key: JUNE_RSS_WARN_MB
+        value: "350"
+      - key: JUNE_MAX_STORED_CHATS
+        value: "150"
+      - key: JUNE_MAX_MEDIA_MB
+        value: "48"
+      - key: JUNE_HOT_RELOAD
+        value: "false"
+        
