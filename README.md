@@ -6,7 +6,7 @@
 </div>
 
 <div align="center">
-  <img src="https://u.pone.rs/owkxihtz.jpeg" alt="JUNE X" height="250">
+  <img src="https://u.pone.rs/nvntykhl.jpeg" alt="JUNE X" height="250">
 </div>
 
 ---
