@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     buildCommand: npm install --omit=dev
-    startCommand: node --max-old-space-size=384 --expose-gc index.js
+    startCommand: node index.js
     healthCheckPath: /health
     envVars:
       - key: NODE_ENV
