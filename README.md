@@ -1,12 +1,12 @@
 <div align="center">
-  <h1>JUNE-X ULTRA</h1>
+  <h1>🎄 JUNE-X ULTRA 🎄</h1>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Rockwell&size=45&pause=1000&color=33ff00&center=true&width=800&height=80&lines=June-Official;Multi+Device+Whatsapp+Bot;Made+by+Supreme" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://u.pone.rs/nvntykhl.jpeg" alt="JUNE X" height="250">
+  <img src="https://u.pone.rs/nvntykhl.jpeg" alt="JUNE X" height="350">
 </div>
 
 ---
