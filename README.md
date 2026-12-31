@@ -53,9 +53,9 @@
 
 | Method | Button |
 |--------|--------|
-| **Pair 1** | <a href="https://pair1.junex.space/"><img src="https://img.shields.io/badge/Pair%201-1a1a4e?style=for-the-badge&logo=whatsapp&logoColor=white"/></a> |
-| **Pair 2** | <a href="https://pair1.junex.space"><img src="https://img.shields.io/badge/Pair%202-1a1a4e?style=for-the-badge&logo=whatsapp&logoColor=white"/></a> |
-| **QR Code** | <a href="https://burning-lorena-eminentbo-ede53cc1.koyeb.app/pair"><img src="https://img.shields.io/badge/QR%20Code-1a1a4e?style=for-the-badge&logo=whatsapp&logoColor=white"/></a> |
+| **Pair 1** | <a href="https://main-june-server.cloud.mistral.run/"><img src="https://img.shields.io/badge/Pair%201-1a1a4e?style=for-the-badge&logo=whatsapp&logoColor=white"/></a> |
+| **Pair 2** | <a href="https://main-june-server.cloud.mistral.run"><img src="https://img.shields.io/badge/Pair%202-1a1a4e?style=for-the-badge&logo=whatsapp&logoColor=white"/></a> |
+| **QR Code** | <a href="https://main-june-server.cloud.mistral.run"><img src="https://img.shields.io/badge/QR%20Code-1a1a4e?style=for-the-badge&logo=whatsapp&logoColor=white"/></a> |
 
 </div>
 
